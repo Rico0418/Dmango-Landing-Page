@@ -1,0 +1,122 @@
+.pricing-grid {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-8);
+  margin-top: var(--spacing-10);
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  background-color: var(--surface-container-lowest);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-8);
+  width: 100%;
+  max-width: 400px;
+  box-shadow: var(--shadow-ambient);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-4px);
+}
+
+.pricing-card.highlight {
+  background: radial-gradient(circle at top right, var(--surface-container-low) 0%, var(--surface-container-lowest) 100%);
+  border: 2px solid var(--outline-variant);
+}
+
+.pricing-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--secondary-container);
+  color: var(--on-secondary-container);
+  padding: 0.25rem 1rem;
+  border-radius: var(--radius-full);
+}
+
+.pricing-header h3 {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-2);
+}
+
+.pricing-amount {
+  margin: var(--spacing-6) 0;
+  padding-bottom: var(--spacing-6);
+  border-bottom: 1px solid var(--surface-container);
+}
+
+.pricing-amount .price {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1;
+}
+
+.pricing-amount .period {
+  color: var(--on-surface-variant);
+  margin-left: var(--spacing-2);
+}
+
+.block {
+  display: block;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.pricing-features {
+  list-style: none;
+  margin-bottom: var(--spacing-8);
+  flex-grow: 1;
+}
+
+.pricing-features li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-4);
+  color: var(--on-surface-variant);
+}
+
+.check-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: var(--spacing-4);
+  color: var(--primary-container);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.btn-pricing {
+  padding: 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.btn-pricing.primary {
+  background-color: var(--primary);
+  color: var(--on-primary);
+}
+
+.btn-pricing.primary:hover {
+  background: radial-gradient(circle at center, var(--primary-container) 0%, var(--primary) 100%);
+  box-shadow: 0 4px 14px rgba(155, 47, 0, 0.2);
+}
+
+.btn-pricing.secondary {
+  background-color: var(--surface-container);
+  color: var(--on-surface);
+}
+
+.btn-pricing.secondary:hover {
+  background-color: var(--surface-container-highest);
+}

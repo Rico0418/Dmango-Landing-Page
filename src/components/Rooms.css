@@ -1,0 +1,77 @@
+.rooms-grid {
+  display: grid;
+  margin: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-6);
+}
+
+.room-card {
+  background-color: var(--surface-container-lowest);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-ambient);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+}
+
+.room-image-wrapper {
+  position: relative;
+  height: 250px;
+}
+
+.room-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.room-price-chip {
+  position: absolute;
+  bottom: var(--spacing-4);
+  left: var(--spacing-4);
+  background-color: rgba(244, 244, 243, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  color: var(--on-surface);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.room-info {
+  padding: var(--spacing-6);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.room-info h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-2);
+}
+
+.room-info p {
+  margin-bottom: var(--spacing-6);
+  flex-grow: 1;
+}
+
+.btn-room {
+  background-color: var(--surface-container);
+  color: var(--on-surface);
+  padding: 0.75rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.room-card:hover .btn-room {
+  background: radial-gradient(circle at center, var(--primary-container) 0%, var(--primary) 100%);
+  color: var(--on-primary);
+}

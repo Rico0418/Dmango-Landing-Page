@@ -1,0 +1,93 @@
+.contact-wrapper {
+  background-color: var(--tertiary-fixed);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-10) var(--spacing-6);
+  box-shadow: var(--shadow-ambient);
+}
+
+.contact-methods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-6);
+  margin-top: var(--spacing-10);
+  padding: 0 var(--spacing-4);
+}
+
+.contact-card {
+  background-color: var(--surface-container-lowest);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: var(--shadow-ambient);
+  transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+}
+
+.contact-card.highlight-whatsapp {
+  background-color: #25D366; /* WhatsApp brand color */
+  color: #ffffff;
+}
+
+.contact-card.highlight-whatsapp .text-muted {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.contact-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--surface-container-low);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-4);
+}
+
+.contact-icon.whatsapp {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.contact-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-2);
+}
+
+.contact-link {
+  margin-top: auto;
+  padding-top: var(--spacing-4);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--primary);
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: var(--primary-container);
+}
+
+.btn-whatsapp {
+  margin-top: auto;
+  background-color: #ffffff;
+  color: #128C7E;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-family: var(--font-body);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: inline-block;
+  margin-top: var(--spacing-6);
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  background-color: #f0fdf4;
+}

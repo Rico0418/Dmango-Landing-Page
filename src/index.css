@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Colors */
+  --primary: #9b2f00;
+  --primary-container: #c2410c;
+  --on-primary: #ffffff;
+  
+  --secondary: #855300;
+  --secondary-container: #fea619;
+  
+  --surface: #f9f9f8;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f4f4f3;
+  --surface-container: #eeeeed;
+  
+  --tertiary-fixed: #f2e0c8;
+  
+  --on-surface: #1a1c1c;
+  --on-surface-variant: #59413a;
+  --outline-variant: #e1bfb5;
+  
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Manrope', sans-serif;
+  
+  /* Spacing */
+  --spacing-2: 0.5rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-10: 3.5rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+  
+  /* Radius */
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-ambient: 0px 12px 32px -4px rgba(26, 28, 28, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--surface);
+  color: var(--on-surface);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  color: var(--on-surface);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+.label-md {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.body-lg {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.display-lg {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+}
+
+.section-padding {
+  margin-top: var(--spacing-20);
+  margin-bottom: var(--spacing-20);
+  padding: 0 var(--spacing-8);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
